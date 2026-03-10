@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REYCO Group | Corporate Gifts in Bulk</title>
+  <meta
+    name="description"
+    content="REYCO Group supplies premium corporate gift sets in bulk for clients, partner companies, visitors, and events."
+  />
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f1115;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .section { padding: 88px 0; }
+    .muted { color: rgba(255,255,255,0.72); }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.26em;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 14px;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: rgba(15,17,21,0.82);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+    }
+
+    .brand span {
+      font-weight: 400;
+      letter-spacing: 0;
+      opacity: 0.8;
+      font-size: 20px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.82);
+      font-size: 15px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 22px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.14);
+      transition: 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: #ffffff;
+      color: #101216;
+      font-weight: 700;
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.04);
+      color: #ffffff;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at top right, rgba(255,255,255,0.15), transparent 22%),
+        radial-gradient(circle at bottom left, rgba(201,169,110,0.12), transparent 26%),
+        #0f1115;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 48px;
+      align-items: center;
+      min-height: calc(100vh - 76px);
+      padding: 60px 0;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(42px, 6vw, 72px);
+      line-height: 1.05;
+      max-width: 760px;
+    }
+
+    .hero p {
+      max-width: 640px;
+      font-size: 18px;
+      color: rgba(255,255,255,0.74);
+      margin-top: 22px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 36px;
+      max-width: 720px;
+    }
+
+    .stat-card,
+    .card,
+    .product-card,
+    .location-card,
+    .step,
+    .contact-box,
+    .showcase-panel {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 24px;
+    }
+
+    .stat-card {
+      padding: 20px;
+    }
+
+    .stat-card strong {
+      display: block;
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+
+    .showcase-panel {
+      padding: 22px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .card {
+      padding: 22px;
+      min-height: 190px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+    }
+
+    .card .emoji {
+      font-size: 34px;
+      margin-bottom: 16px;
+      display: inline-block;
+    }
+
+    .card h3,
+    .product-card h3,
+    .step h3,
+    .location-card h3 {
+      margin: 0 0 10px;
+      font-size: 24px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .product-card, .step, .location-card {
+      padding: 28px;
+    }
+
+    .product-card p, .card p, .step p, .location-card p { color: rgba(255,255,255,0.7); }
+
+    .list-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .list-item {
+      padding: 16px 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.03);
+      color: rgba(255,255,255,0.88);
+    }
+
+    .locations {
+      background: rgba(255,255,255,0.025);
+      border-top: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr 0.95fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .contact-box {
+      padding: 30px;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    input, textarea {
+      width: 100%;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: #171a20;
+      color: #fff;
+      border-radius: 16px;
+      padding: 15px 16px;
+      font: inherit;
+    }
+
+    textarea { min-height: 130px; resize: vertical; }
+
+    .contact-meta {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .meta-row {
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .footer {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 28px 0 36px;
+      color: rgba(255,255,255,0.62);
+      font-size: 14px;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .grid-2,
+      .contact-wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-3 { grid-template-columns: 1fr; }
+      .showcase-grid, .list-grid, .stats { grid-template-columns: 1fr; }
+      .nav { padding: 14px 0; align-items: flex-start; flex-direction: column; }
+      .hero-grid { min-height: auto; }
+    }
+
+    @media (max-width: 640px) {
+      .section { padding: 68px 0; }
+      .hero p { font-size: 16px; }
+      .brand { font-size: 22px; }
+      .brand span { font-size: 17px; }
+      .nav-links { gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">REYCO <span>Group</span></div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#locations">Locations</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="#contact">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Premium corporate gifting</div>
+        <h1>Bulk corporate gift sets that make your brand look polished.</h1>
+        <p>
+          REYCO Group supplies premium gift items in bulk for corporate companies that want to impress
+          partner companies, clients, event guests, and visitors. From notebooks and water bottles to full
+          branded gift sets, we help businesses gift professionally and at scale.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Request Bulk Pricing</a>
+          <a class="btn btn-secondary" href="#products">Explore Gift Options</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat-card">
+            <strong>Bulk</strong>
+            <span class="muted">Large quantity supply for companies and events.</span>
+          </div>
+          <div class="stat-card">
+            <strong>Custom</strong>
+            <span class="muted">Branding, packaging, and logo customization.</span>
+          </div>
+          <div class="stat-card">
+            <strong>Premium</strong>
+            <span class="muted">Professional presentation for client-facing gifting.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="showcase-panel">
+        <div class="showcase-grid">
+          <div class="card">
+            <div class="emoji">📓</div>
+            <h3>Notebook Sets</h3>
+            <p>Elegant journals and notebooks ideal for meetings, welcome packs, and executive gifting.</p>
+          </div>
+          <div class="card">
+            <div class="emoji">🥤</div>
+            <h3>Drinkware</h3>
+            <p>Branded bottles and tumblers that are practical, premium, and useful every day.</p>
+          </div>
+          <div class="card">
+            <div class="emoji">✒️</div>
+            <h3>Desk Essentials</h3>
+            <p>Pens and office accessories that fit perfectly into curated business gift boxes.</p>
+          </div>
+          <div class="card">
+            <div class="emoji">🎁</div>
+            <h3>Full Gift Boxes</h3>
+            <p>Complete sets for visitors, partners, events, onboarding, and client appreciation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="eyebrow">About REYCO Group</div>
+      <h2 style="font-size: clamp(30px, 4vw, 46px); margin: 0 0 16px;">Corporate gifts built for modern business relationships.</h2>
+      <p class="muted" style="max-width: 820px; font-size: 18px;">
+        We work with businesses looking for quality gift items in bulk. Whether you need visitor gift sets,
+        client appreciation boxes, partner-company gifts, or conference giveaways, REYCO Group helps you
+        present your brand with quality, consistency, and a premium feel.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="products" style="padding-top: 0;">
+    <div class="container">
+      <div class="eyebrow">What we offer</div>
+      <h2 style="font-size: clamp(30px, 4vw, 44px); margin: 0 0 14px;">Gift items your clients and visitors actually keep.</h2>
+      <p class="muted" style="max-width: 760px; margin-bottom: 32px;">Suitable for client gifting, partner relations, executive kits, conference packs, and visitor welcome sets.</p>
+
+      <div class="grid-3">
+        <div class="product-card">
+          <h3>Executive Gift Sets</h3>
+          <p>Curated combinations of notebooks, bottles, pens, mugs, and desk accessories for VIPs, partners, and senior clients.</p>
+        </div>
+        <div class="product-card">
+          <h3>Bulk Corporate Orders</h3>
+          <p>Reliable large-quantity supply for events, company gifting, onboarding packs, and business campaigns.</p>
+        </div>
+        <div class="product-card">
+          <h3>Custom Branding</h3>
+          <p>Add your company logo, colors, and packaging style to create a more polished and memorable gift experience.</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top: 28px;">
+        <div class="product-card">
+          <div class="eyebrow">Popular categories</div>
+          <div class="list-grid">
+            <div class="list-item">Notebooks & journals</div>
+            <div class="list-item">Water bottles & tumblers</div>
+            <div class="list-item">Pens & desk accessories</div>
+            <div class="list-item">Conference gift packs</div>
+            <div class="list-item">Visitor welcome kits</div>
+            <div class="list-item">Client appreciation sets</div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="eyebrow">Why companies choose us</div>
+          <p><strong>Made for B2B gifting:</strong> we focus on business orders, not one-off retail sales.</p>
+          <p><strong>Professional presentation:</strong> better packaging and product pairing creates a more premium impression.</p>
+          <p><strong>Flexible ordering:</strong> useful for visitors, events, clients, partner companies, and internal corporate gifting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section locations" id="locations">
+    <div class="container">
+      <div class="eyebrow">Our presence</div>
+      <h2 style="font-size: clamp(30px, 4vw, 44px); margin: 0 0 30px;">Serving businesses across multiple locations.</h2>
+      <div class="grid-3">
+        <div class="location-card">
+          <h3>Dhaka</h3>
+          <p>Bangladesh</p>
+          <p class="muted">Primary base for operations and corporate gifting supply.</p>
+        </div>
+        <div class="location-card">
+          <h3>Kuala Lumpur</h3>
+          <p>Malaysia</p>
+          <p class="muted">Office presence supporting international business relationships.</p>
+        </div>
+        <div class="location-card">
+          <h3>London</h3>
+          <p>United Kingdom</p>
+          <p class="muted">Office presence for broader regional access and business networking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="eyebrow">How it works</div>
+      <h2 style="font-size: clamp(30px, 4vw, 44px); margin: 0 0 30px;">Simple process, business-ready results.</h2>
+      <div class="grid-3">
+        <div class="step">
+          <h3>1. Tell us what you need</h3>
+          <p>Share your quantity, budget, timeline, and the kind of recipients you are gifting.</p>
+        </div>
+        <div class="step">
+          <h3>2. We prepare the right set</h3>
+          <p>We suggest suitable items, branding options, and packaging based on your needs.</p>
+        </div>
+        <div class="step">
+          <h3>3. You gift with confidence</h3>
+          <p>Receive premium gift sets that feel thoughtful, practical, and professionally presented.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container contact-wrap">
+      <div>
+        <div class="eyebrow">Contact us</div>
+        <h2 style="font-size: clamp(30px, 4vw, 44px); margin: 0 0 16px;">Need bulk corporate gift items for your business?</h2>
+        <p class="muted" style="font-size: 18px; max-width: 700px;">
+          Tell us what kind of items you need and your estimated quantity. We will help you create a corporate gifting solution that matches your brand and occasion.
+        </p>
+
+        <div class="contact-meta">
+          <div class="meta-row"><strong>Email:</strong> sales@reycogroup.com</div>
+          <div class="meta-row"><strong>Locations:</strong> Dhaka, Bangladesh • Kuala Lumpur • London</div>
+        </div>
+      </div>
+
+      <div class="contact-box">
+        <form onsubmit="handleSubmit(event)">
+          <input type="text" placeholder="Company name" required />
+          <input type="email" placeholder="Work email" required />
+          <input type="text" placeholder="Estimated quantity" />
+          <textarea placeholder="Tell us what items you need"></textarea>
+          <button class="btn btn-primary" type="submit">Request Quote</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="year"></span> REYCO Group. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleSubmit(event) {
+      event.preventDefault();
+      alert('Thanks. Your quote request form is ready. To receive actual submissions, connect this form to email or a form service later.');
+    }
+  </script>
+</body>
+</html>
